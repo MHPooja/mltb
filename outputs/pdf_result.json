@@ -1,0 +1,57 @@
+{
+  "module": "pdf_analysis",
+  "pdf_file": "negativereport.pdf",
+  "pages": 5,
+  "patient_info": {
+    "name": "Not found",
+    "age": "29 years",
+    "gender": "Female",
+    "date": "25/04/2024",
+    "id": "PT-2024-TB-00901"
+  },
+  "spo2_values": [
+    98,
+    97
+  ],
+  "avg_spo2": 97.5,
+  "lung_function": {
+    "fev1": "2.85",
+    "fvc": "3.20",
+    "fev1_fvc_ratio": "0.89",
+    "lung_findings": []
+  },
+  "test_results": {
+    "sputum_test": {
+      "found": true,
+      "result": "Negative",
+      "detail": "No AFB detected \u2014 No active TB"
+    },
+    "bal_test": {
+      "found": false,
+      "result": "Not found",
+      "detail": ""
+    },
+    "igra_test": {
+      "found": true,
+      "result": "Negative",
+      "detail": "No TB infection detected"
+    },
+    "mantoux_test": {
+      "found": true,
+      "result": "4mm (Negative)",
+      "detail": "Induration 4mm \u2014 below 10mm threshold"
+    },
+    "lung_report": {
+      "found": true,
+      "result": "Found",
+      "detail": "Normal chest X-ray \u2014 no TB findings"
+    }
+  },
+  "medications": [
+    "inh"
+  ],
+  "severity": "Mild",
+  "pdf_score": 0.05,
+  "risk_level": "Low",
+  "tb_prediction": "TB Negative"
+}

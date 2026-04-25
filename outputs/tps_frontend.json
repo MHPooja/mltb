@@ -1,0 +1,16 @@
+{
+  "current_tps": 4.66,
+  "safety_status": "SAFE",
+  "last_updated": "2026-04-25T16:25:08.560459",
+  "module_scores": {
+    "symptoms": 0.0,
+    "spo2": 0.33333333333333337,
+    "pdf": 1.0,
+    "tb_ai": 19.580000000000002,
+    "voice": 0.0
+  },
+  "recommendations": [
+    "\u2705 TPS within safe ranges - continue regular monitoring"
+  ],
+  "trend": "No historical data available"
+}

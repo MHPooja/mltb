@@ -1,0 +1,44 @@
+{
+  "2026-04-25": {
+    "date": "2026-04-25",
+    "time_context": "day",
+    "symptoms": {
+      "cough": {
+        "present": true,
+        "level": "medium",
+        "frequency": "frequent"
+      },
+      "fever": {
+        "present": true,
+        "pattern": "rising"
+      },
+      "sweat": {
+        "present": false
+      },
+      "weight": {
+        "value": 67.0
+      },
+      "appetite": {
+        "loss": false
+      }
+    },
+    "symptom_scores": {
+      "cough": 60.0,
+      "fever": 80,
+      "sweat": 0.0,
+      "weight": 0.0,
+      "appetite": 0.0
+    },
+    "symptom_score": 35.0,
+    "spo2_value": 93.8,
+    "spo2_score": 5,
+    "external_scores": {
+      "pdf_score": 5.0,
+      "tb_ai_score": 19.580000000000002
+    },
+    "tps_score": 21.37,
+    "safety_status": "LOW RISK",
+    "action_required": "Continue monitoring, maintain healthy habits",
+    "timestamp": "2026-04-25T16:43:08.229631"
+  }
+}

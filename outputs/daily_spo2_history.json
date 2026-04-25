@@ -1,0 +1,24 @@
+{
+  "spo2_readings": [
+    {
+      "spo2": 96.0,
+      "status": "Normal",
+      "timestamp": "2026-04-25 16:40:00"
+    },
+    {
+      "spo2": 96.0,
+      "status": "Normal",
+      "timestamp": "2026-04-25 16:40:14"
+    },
+    {
+      "spo2": 87.3,
+      "status": "Severe Hypoxia",
+      "timestamp": "2026-04-25 16:41:03"
+    },
+    {
+      "spo2": 93.8,
+      "status": "Mild Hypoxia",
+      "timestamp": "2026-04-25 16:41:29"
+    }
+  ]
+}

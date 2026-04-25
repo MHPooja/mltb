@@ -1,0 +1,64 @@
+{
+  "module": "xray_analysis",
+  "tb_prediction": "Normal",
+  "tb_score": 0.1958,
+  "confidence": 0.8042,
+  "severity": "None",
+  "active_findings": [
+    "Pneumonia",
+    "Nodule",
+    "Mass"
+  ],
+  "gradcam_saved": true,
+  "image_path": "outputs/tb_result.png",
+  "tb_findings": {
+    "Atelectasis": 0.0523,
+    "Consolidation": 0.0004,
+    "Infiltration": 0.0483,
+    "Pneumothorax": 0.0433,
+    "Edema": 0.0,
+    "Emphysema": 0.0016,
+    "Fibrosis": 0.0027,
+    "Effusion": 0.0258,
+    "Pneumonia": 0.145,
+    "Pleural_Thickening": 0.0,
+    "Cardiomegaly": 0.0003,
+    "Nodule": 0.5138,
+    "Mass": 0.4197,
+    "Hernia": 0.1704,
+    "": 0.5
+  },
+  "white_patch_analysis": {
+    "total_patches": 0,
+    "bilateral": false,
+    "upper_lobe": false,
+    "patch_risk_score": 0.0,
+    "patches": []
+  },
+  "heatmap_analysis": {
+    "red_meaning": "High TB suspicion \u2014 active TB lesion",
+    "yellow_meaning": "Moderate suspicion \u2014 possible infiltration",
+    "blue_meaning": "Normal tissue \u2014 no TB activity",
+    "left_lung": "Normal tissue \u2014 no significant TB activity",
+    "right_lung": "Normal tissue \u2014 no significant TB activity",
+    "upper_zone": "Normal tissue \u2014 no significant TB activity",
+    "lower_zone": "Normal tissue \u2014 no significant TB activity",
+    "most_suspicious": "Right Lung"
+  },
+  "frontend_display": {
+    "main_image": "outputs/tb_result.png",
+    "panels": [
+      "Original X-ray",
+      "Preprocessed",
+      "White Patch Detection",
+      "Grad-CAM Heatmap"
+    ],
+    "color_legend": {
+      "red": "High TB suspicion \u2014 active lesion",
+      "orange": "Moderate risk patch",
+      "yellow": "Low risk patch",
+      "blue": "Normal tissue on heatmap"
+    },
+    "summary_text": "Normal | Score: 19.6% | Severity: None | Patches: 0 | Bilateral: False"
+  }
+}

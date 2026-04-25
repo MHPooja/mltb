@@ -1,0 +1,20 @@
+{
+  "current_spo2": 93.8,
+  "spo2_status": "Mild Hypoxia",
+  "spo2_tps_score": 0.08,
+  "comparison": {
+    "past_spo2": 87.3,
+    "past_all_values": [
+      96.0,
+      96.0,
+      87.3
+    ],
+    "current_spo2": 93.8,
+    "difference": 6.5,
+    "trend": "Increasing",
+    "alert": "\u2705 SpO2 improving",
+    "concern_level": "Low"
+  },
+  "pdf_info": null,
+  "disclaimer": "Camera PPG is not medical grade. Consult doctor for accurate readings."
+}

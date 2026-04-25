@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-04-25T16:25:08.560459",
+  "tps_calculation": {
+    "overall_score": 4.66,
+    "safety_status": "SAFE",
+    "action_required": "Normal monitoring schedule",
+    "module_contributions": {
+      "symptoms": 0.0,
+      "spo2": 0.33333333333333337,
+      "pdf": 1.0,
+      "tb_ai": 19.580000000000002,
+      "voice": 0.0
+    },
+    "weights_used": {
+      "symptoms": 0.225,
+      "spo2": 0.1,
+      "pdf": 0.225,
+      "tb_ai": 0.225,
+      "voice": 0.225
+    }
+  },
+  "module_data": {
+    "symptoms_available": true,
+    "spo2_available": true,
+    "pdf_available": true,
+    "tb_ai_available": true,
+    "voice_available": true
+  },
+  "trend_analysis": "No historical data available",
+  "recommendations": [
+    "\u2705 TPS within safe ranges - continue regular monitoring"
+  ]
+}
