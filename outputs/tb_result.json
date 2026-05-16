@@ -1,10 +1,11 @@
 {
   "module": "xray_analysis",
-  "tb_prediction": "Normal",
-  "tb_score": 0.1958,
-  "confidence": 0.8042,
-  "severity": "None",
+  "tb_prediction": "TB Positive",
+  "tb_score": 0.6757,
+  "confidence": 0.6757,
+  "severity": "Moderate",
   "active_findings": [
+    "Infiltration",
     "Pneumonia",
     "Nodule",
     "Mass"
@@ -12,20 +13,20 @@
   "gradcam_saved": true,
   "image_path": "outputs/tb_result.png",
   "tb_findings": {
-    "Atelectasis": 0.0523,
-    "Consolidation": 0.0004,
-    "Infiltration": 0.0483,
-    "Pneumothorax": 0.0433,
-    "Edema": 0.0,
-    "Emphysema": 0.0016,
-    "Fibrosis": 0.0027,
-    "Effusion": 0.0258,
-    "Pneumonia": 0.145,
-    "Pleural_Thickening": 0.0,
-    "Cardiomegaly": 0.0003,
-    "Nodule": 0.5138,
-    "Mass": 0.4197,
-    "Hernia": 0.1704,
+    "Atelectasis": 0.0663,
+    "Consolidation": 0.0062,
+    "Infiltration": 0.336,
+    "Pneumothorax": 0.0199,
+    "Edema": 0.0009,
+    "Emphysema": 0.0001,
+    "Fibrosis": 0.0318,
+    "Effusion": 0.0287,
+    "Pneumonia": 0.188,
+    "Pleural_Thickening": 0.0007,
+    "Cardiomegaly": 0.001,
+    "Nodule": 0.5392,
+    "Mass": 0.5428,
+    "Hernia": 0.0213,
     "": 0.5
   },
   "white_patch_analysis": {
@@ -59,6 +60,6 @@
       "yellow": "Low risk patch",
       "blue": "Normal tissue on heatmap"
     },
-    "summary_text": "Normal | Score: 19.6% | Severity: None | Patches: 0 | Bilateral: False"
+    "summary_text": "TB Positive | Score: 67.6% | Severity: Moderate | Patches: 0 | Bilateral: False"
   }
 }

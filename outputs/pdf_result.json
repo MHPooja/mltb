@@ -1,30 +1,38 @@
 {
   "module": "pdf_analysis",
-  "pdf_file": "negativereport.pdf",
+  "pdf_file": "positivereport.pdf",
   "pages": 5,
   "patient_info": {
     "name": "Not found",
-    "age": "29 years",
+    "age": "38 years",
     "gender": "Female",
     "date": "25/04/2024",
-    "id": "PT-2024-TB-00901"
+    "id": "PT-2024-TB-00892",
+    "nikshay_id": "TN-CBE-2024-00892"
   },
   "spo2_values": [
-    98,
-    97
+    94,
+    89
   ],
-  "avg_spo2": 97.5,
+  "avg_spo2": 91.5,
   "lung_function": {
-    "fev1": "2.85",
-    "fvc": "3.20",
-    "fev1_fvc_ratio": "0.89",
-    "lung_findings": []
+    "fev1": "1.92",
+    "fvc": "2.65",
+    "fev1_fvc_ratio": "0.72",
+    "lung_findings": [
+      "pleural effusion",
+      "consolidation",
+      "infiltration",
+      "cavitation",
+      "opacity",
+      "effusion"
+    ]
   },
   "test_results": {
     "sputum_test": {
       "found": true,
-      "result": "Negative",
-      "detail": "No AFB detected \u2014 No active TB"
+      "result": "Positive",
+      "detail": "AFB detected \u2014 Active TB confirmed"
     },
     "bal_test": {
       "found": false,
@@ -33,25 +41,31 @@
     },
     "igra_test": {
       "found": true,
-      "result": "Negative",
-      "detail": "No TB infection detected"
+      "result": "Positive",
+      "detail": "TB infection detected"
     },
     "mantoux_test": {
       "found": true,
-      "result": "4mm (Negative)",
-      "detail": "Induration 4mm \u2014 below 10mm threshold"
+      "result": "22mm (Positive)",
+      "detail": "Induration 22mm \u2014 above 10mm threshold"
     },
     "lung_report": {
       "found": true,
       "result": "Found",
-      "detail": "Normal chest X-ray \u2014 no TB findings"
+      "detail": "Abnormal \u2014 TB related findings present"
     }
   },
   "medications": [
-    "inh"
+    "isoniazid",
+    "rifampicin",
+    "pyrazinamide",
+    "ethambutol",
+    "dots",
+    "hrze",
+    "hrz"
   ],
-  "severity": "Mild",
-  "pdf_score": 0.05,
-  "risk_level": "Low",
-  "tb_prediction": "TB Negative"
+  "severity": "Severe",
+  "pdf_score": 1.0,
+  "risk_level": "High",
+  "tb_prediction": "TB Positive"
 }

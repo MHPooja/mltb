@@ -19,6 +19,16 @@
       "spo2": 93.8,
       "status": "Mild Hypoxia",
       "timestamp": "2026-04-25 16:41:29"
+    },
+    {
+      "spo2": 90.2,
+      "status": "Moderate Hypoxia",
+      "timestamp": "2026-04-25 19:42:32"
+    },
+    {
+      "spo2": 95.5,
+      "status": "Normal",
+      "timestamp": "2026-04-25 19:58:46"
     }
   ]
 }

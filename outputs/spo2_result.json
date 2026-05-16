@@ -1,16 +1,18 @@
 {
-  "current_spo2": 93.8,
-  "spo2_status": "Mild Hypoxia",
-  "spo2_tps_score": 0.08,
+  "current_spo2": 95.5,
+  "spo2_status": "Normal",
+  "spo2_tps_score": 0.0,
   "comparison": {
-    "past_spo2": 87.3,
+    "past_spo2": 90.2,
     "past_all_values": [
       96.0,
       96.0,
-      87.3
+      87.3,
+      93.8,
+      90.2
     ],
-    "current_spo2": 93.8,
-    "difference": 6.5,
+    "current_spo2": 95.5,
+    "difference": 5.3,
     "trend": "Increasing",
     "alert": "\u2705 SpO2 improving",
     "concern_level": "Low"
